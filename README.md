@@ -1,2 +1,3 @@
-# micro-code-reviewer-h4gf
-Automated issue comment bot repository
+# Micro Code Reviewer H4Gf
+
+Automated issue comment bot repository.
